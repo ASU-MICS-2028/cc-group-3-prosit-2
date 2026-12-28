@@ -54,6 +54,6 @@ If the task isn't in `PLAN.md`, or its "Blocked by" isn't ✅, say so before sta
 - **Cloud:** AWS `af-south-1`, team account `ashesi-dev`. Secrets live in Secrets Manager; services use IAM roles, never keys in code. Any new resource goes in the team cost tracker, and gets torn down when its lab is done.
 - **Ask before anything outward-facing or hard to undo:** `terraform apply` / `destroy`, deleting data or resources, merging PRs, changing GitHub settings, sending messages.
 - **Reuse before writing:** check the Prosit 1 repo first ([`knowledge/prosit-1.md`](./knowledge/prosit-1.md)).
-- **Real deadlines beat the syllabus.** They've differed every time; take them from the README or the team, not from `knowledge/course.md`.
+- **Real deadlines beat the syllabus.** They've differed every time; take them from the README or the team, not from the syllabus.
 - **Workflow:** branch → PR into `main` → one teammate approves → squash-merge. Don't stack PRs. See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - **AI use is declared** in [`docs/ai-tools-usage.md`](./docs/ai-tools-usage.md) (Ashesi policy).
