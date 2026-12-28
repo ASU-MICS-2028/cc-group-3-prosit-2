@@ -14,11 +14,6 @@ anyone else's setup to get going.
 | File | Read it when |
 |---|---|
 | [`../PLAN.md`](../PLAN.md) | You want to know what to do next, who owns it, and what it's waiting on |
-| [`course.md`](./course.md) | You need the syllabus: week-by-week topics, grading, late-work rules, books |
-| [`lectures.md`](./lectures.md) | You're revising, or need to justify a design with what the lectures taught (Weeks 1–4 so far) |
-| [`course-reference.md`](./course-reference.md) | You need a term defined, or the tutorial and prerequisites in short (Linux, networking, databases, commands) |
-| [`brief.md`](./brief.md) | You need to know what HealthConnect is meant to be |
-| [`labs.md`](./labs.md) | You're working on a lab: requirements, deliverables, rubric, gotchas |
 | [`prosit-1.md`](./prosit-1.md) | You want to reuse something from AgroConnect (Prosit 1) |
 | [`workspace.md`](./workspace.md) | You're looking for a file: where the brief, labs, plan and reports live |
 | [`sessions/`](./sessions/) | You want to know what happened in an earlier working session |
@@ -27,7 +22,7 @@ anyone else's setup to get going.
 
 ## Quick facts
 
-- **Course:** ICS 534 Cloud Computing, Ashesi University, Fall 2026. Facilitator: Prof. Robert A. Sowah; co-instructor Dr. Stephane Nwolley; FI Shullamite Konama Darteh.
+- **Course:** ICS 534 Cloud Computing, Ashesi University, Fall 2026.
 - **Sessions:** lecture Monday 1:15–2:45 pm; lab Thursday 8:00–11:15 am (Patrick Nutor Hall 115).
 - **Team:** Group 3, Highlanders. Joseph Etse (PM/API), Eugene Sewor (Cloud/DevOps), Elise Kennedy-Angbo (Data), Perfect Avugla (Frontend).
 - **Cloud:** AWS, region `af-south-1` (Cape Town). The launch deck gives $400 of credits per team for Prosit 2.
